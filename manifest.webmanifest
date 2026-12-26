@@ -1,0 +1,30 @@
+{
+ "name": "Мои цели",
+ "short_name": "Мои цели",
+ "description": "Цели, план на день, чувства и дневник",
+ "lang": "ru",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#e8eef2",
+ "theme_color": "#dbe7ee",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
