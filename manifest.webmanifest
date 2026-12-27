@@ -11,17 +11,17 @@
  "theme_color": "#dbe7ee",
  "icons": [
   {
-   "src": "icon-192.png",
+   "src": "zvezda-192.png",
    "sizes": "192x192",
    "type": "image/png"
   },
   {
-   "src": "icon-512.png",
+   "src": "zvezda-512.png",
    "sizes": "512x512",
    "type": "image/png"
   },
   {
-   "src": "icon-maskable.png",
+   "src": "zvezda-maskable.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "maskable"
