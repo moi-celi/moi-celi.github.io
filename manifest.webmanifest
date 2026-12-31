@@ -7,8 +7,8 @@
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
- "background_color": "#e8eef2",
- "theme_color": "#dbe7ee",
+ "background_color": "#9cc3d7",
+ "theme_color": "#b4d1dc",
  "icons": [
   {
    "src": "zvezda-192.png",
